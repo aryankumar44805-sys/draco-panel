@@ -1,0 +1,13 @@
+/* FINAL BOSS UI – DRACO */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{background:radial-gradient(circle at top,#020617,#000);color:#e5e7eb;min-height:100vh}
+.container{max-width:430px;margin:auto;padding:16px}
+.card{background:rgba(255,255,255,.08);backdrop-filter:blur(18px);border-radius:22px;
+padding:22px;box-shadow:0 0 30px rgba(56,189,248,.35)}
+h1,h2{text-align:center;background:linear-gradient(90deg,#38bdf8,#22d3ee);
+-webkit-background-clip:text;color:transparent}
+input,select,button{width:100%;margin-top:12px;padding:14px;border-radius:14px;border:none}
+input,select{background:rgba(255,255,255,.12);color:#fff}
+button{background:linear-gradient(135deg,#38bdf8,#22d3ee);color:#020617;font-weight:700}
+#qr img{width:100%;border-radius:16px;margin-top:10px}

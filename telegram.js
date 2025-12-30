@@ -1,0 +1,1 @@
+fetch("https://api.telegram.org/botBOT_TOKEN/sendMessage?chat_id=CHAT_ID&text=New order in Draco Panel");
